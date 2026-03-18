@@ -1,0 +1,79 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Arial" , serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #ddd;
+    margin:16px;
+    padding: 20px;
+}
+
+div{
+    background-color: #fff;
+    flex:1;
+    margin: 16px;
+    padding: 16px;
+}
+
+header{
+    display: flex;
+    background-color:#0073e6 ;
+    color: #fff;
+    height: 60px;
+    justify-content: center;
+    align-items: center;
+}
+
+section{
+    line-height: 1.5;
+}
+
+article {
+    border-bottom: 1px solid  #ddd ;
+    padding:30px;
+}
+
+p{
+   color:#666;
+}
+
+.patato{
+    display:grid;
+
+    margin:10px;
+    grid-template-columns: repeat(3, 1fr);
+    border-bottom: 1px solid #ddd;
+
+    
+}
+
+.patato article img {
+    width: 100%;
+}
+
+.patato article p {
+    text-align: center;
+}
+.patato article{
+   background-color: whitesmoke;
+   margin: 10px;
+}
+
+.echpochmak{
+    border-left:6px solid #0073e6;
+    margin: 30px;
+    background-color:whitesmoke;
+
+}
+
+footer{
+    display: flex;
+    border-top: 1px solid #ddd;
+    align-content: flex-end;
+}
